@@ -11,7 +11,7 @@
 <br>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=roardiamond&label=Profile%20Views&color=7c3aed&style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=yashxchi&label=Profile%20Views&color=7c3aed&style=for-the-badge" />
   <img src="https://img.shields.io/badge/Full--Stack-Developer-7c3aed?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Cyber-Security-purple?style=for-the-badge&logo=hackthebox&logoColor=white" />
   <img src="https://img.shields.io/badge/Available%20for-Hire-7c3aed?style=for-the-badge" />
@@ -22,7 +22,7 @@
 ### About Me
 
 ```diff
-+ Name          : YashXChi (roardiamond)
++ Name          : YashXChi (yashxchi)
 + Role          : Full-Stack Developer | Cyber Enthusiast
 + Experience    : 2+ Years Professional
 + Focus         : Scalable Web Apps + Cyber Security
@@ -85,25 +85,25 @@ Actively exploring **cyber security** fundamentals and working daily with **Kali
     <td width="50%" align="center">
       <h3>VOIDXHUB</h3>
       <p>Core platform — web interface, tournaments & utility services</p>
-      <a href="https://github.com/roardiamond/VOIDXHUB"><img src="https://img.shields.io/badge/Repo-VOIDXHUB-7c3aed?style=flat-square" /></a>
+      <a href="https://github.com/yashxchi/VOIDXHUB"><img src="https://img.shields.io/badge/Repo-VOIDXHUB-7c3aed?style=flat-square" /></a>
       <a href="https://voidxhub.in"><img src="https://img.shields.io/badge/Live-voidxhub.in-a855f7?style=flat-square" /></a>
     </td>
     <td width="50%" align="center">
       <h3>voidxhubv3</h3>
       <p>Next.js 15 + TypeScript rebuild focused on security & performance</p>
-      <a href="https://github.com/roardiamond/voidxhubv3"><img src="https://img.shields.io/badge/Repo-voidxhubv3-7c3aed?style=flat-square" /></a>
+      <a href="https://github.com/yashxchi/voidxhubv3"><img src="https://img.shields.io/badge/Repo-voidxhubv3-7c3aed?style=flat-square" /></a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <h3>voidxhub-backend</h3>
       <p>Python backend — JWT auth, orders, tournaments & admin APIs</p>
-      <a href="https://github.com/roardiamond/voidxhub-backend"><img src="https://img.shields.io/badge/Repo-Backend-7c3aed?style=flat-square" /></a>
+      <a href="https://github.com/yashxchi/voidxhub-backend"><img src="https://img.shields.io/badge/Repo-Backend-7c3aed?style=flat-square" /></a>
     </td>
     <td width="50%" align="center">
       <h3>vxhtourneyv2</h3>
       <p>Tournaments & scrims mobile app (Capacitor)</p>
-      <a href="https://github.com/roardiamond/vxhtourneyv2"><img src="https://img.shields.io/badge/Repo-Tournaments-7c3aed?style=flat-square" /></a>
+      <a href="https://github.com/yashxchi/vxhtourneyv2"><img src="https://img.shields.io/badge/Repo-Tournaments-7c3aed?style=flat-square" /></a>
     </td>
   </tr>
 </table>
@@ -113,15 +113,15 @@ Actively exploring **cyber security** fundamentals and working daily with **Kali
 ### GitHub Analytics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=roardiamond&show_icons=true&theme=radical&hide_border=true&bg_color=0d0d1a&title_color=c084fc&icon_color=a855f7&text_color=e2e8f0&count_private=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yashxchi&show_icons=true&theme=radical&hide_border=true&bg_color=0d0d1a&title_color=c084fc&icon_color=a855f7&text_color=e2e8f0&count_private=true" alt="GitHub Stats" />
   &nbsp;
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=roardiamond&layout=compact&theme=radical&hide_border=true&bg_color=0d0d1a&title_color=c084fc&text_color=e2e8f0" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashxchi&layout=compact&theme=radical&hide_border=true&bg_color=0d0d1a&title_color=c084fc&text_color=e2e8f0" alt="Top Languages" />
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=roardiamond&theme=radical&hide_border=true&background=0d0d1a&ring=a855f7&fire=c084fc&currStreakLabel=c084fc" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=yashxchi&theme=radical&hide_border=true&background=0d0d1a&ring=a855f7&fire=c084fc&currStreakLabel=c084fc" alt="GitHub Streak" />
 </div>
 
 ---
@@ -129,7 +129,7 @@ Actively exploring **cyber security** fundamentals and working daily with **Kali
 ### Connect
 
 <div align="center">
-  <a href="https://github.com/roardiamond"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/yashxchi"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   &nbsp;
   <a href="https://voidxhub.in"><img src="https://img.shields.io/badge/VOIDXHUB-7c3aed?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
   &nbsp;
